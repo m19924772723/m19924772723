@@ -50,6 +50,10 @@
 
 ## 🛠 常用技术栈
 
+> `Python` · `TypeScript/JavaScript` · `Astro` · `Git` · `Shell` · `AI Agent Workflow` · `Hermes Agent` · `Claude Code`
+>
+> 一句话：Python 做数据与自动化，TypeScript + Astro 做前端与博客，Git + Shell 串起三平台流水线，AI Agent 负责日常运转。
+
 ![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/-TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
 ![Astro](https://img.shields.io/badge/-Astro-BC52EE?style=flat-square&logo=astro&logoColor=white)
@@ -59,7 +63,19 @@
 ![Hermes](https://img.shields.io/badge/-Hermes%20Agent-0EA5E9?style=flat-square)
 ![Claude Code](https://img.shields.io/badge/-Claude%20Code-D97757?style=flat-square&logo=anthropic&logoColor=white)
 
+## 🏆 亮点速览
+
+| 维度 | 真实数据 | 说明 |
+|---|---|---|
+| 📦 公开仓库 | **31** | 三平台统一账号 `m19924772723` |
+| 🌐 在线系统 | **4 套** | 博客 / 万象导航 / 知识库 / 每日工作台，全部真实上线 |
+| 🧭 技术方向 | **14 个** | 本机开发能力规划库（前端 / 后端 / AI / 数据 / 移动端 …） |
+| 🔁 镜像平台 | **3 个** | GitHub · Gitee · AtomGit 同哈希同步 |
+| ⏱ 建号至今 | **约 86 天** | 2026-09-16 起，持续构建与记录 |
+
 ## 📊 数据
+
+> 数据卡片来自第三方服务，若图片未加载，上方「亮点速览」表格已给出等价信息。
 
 ![GitHub stats](https://github-readme-stats.vercel.app/api?username=m19924772723&show_icons=true&theme=tokyonight&hide_border=true)
 
